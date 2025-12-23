@@ -1,0 +1,4 @@
+flask
+pytelegrambotapi
+yt_dlp
+telegram
